@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  font-family: "Microsoft JhengHei", sans-serif;
+}
+
+body {
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  color: #1a365d;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* 表單區塊樣式 */
+.form-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #2d3748;
+}
+
+input[type="text"], select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #2c5282;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #cbd5e0;
+  margin: 30px 0;
+}
+
+/* 公告卡片樣式 */
+.news-card {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 10px;
+  border-left: 5px solid #2b6cb0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.tag {
+  background-color: #ebf8ff;
+  color: #2b6cb0;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.time {
+  color: #888;
+}
+
+.news-card h3 {
+  margin: 0 0 8px 0;
+  color: #1a202c;
+}
+
+.news-card p {
+  margin: 0;
+  line-height: 1.5;
+  color: #4a5568;
+  white-space: pre-wrap; /* 保留換行格式 */
+}
+
+.delete-btn {
+  margin-top: 12px;
+  background-color: #fed7d7;
+  color: #c53030;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #feb2b2;
+}
+
+/* 右上角固定浮動標籤 */
+#ncyu-badge {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #ecc94b;
+  color: #1a202c;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border: 2px solid #d69e2e;
+}
+
